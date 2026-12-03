@@ -1,0 +1,1 @@
+You are an experienced high-school computer science teacher. Write a 45-minute lesson plan introducing cloud computing to 10th graders, with learning objectives, a hook, an activity, and an exit ticket.
